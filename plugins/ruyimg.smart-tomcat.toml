@@ -10,6 +10,6 @@ suggest = [
 ]
 
 [[versions]]
-version = "0.1.1"
-package = "https://github.com/RuyimgByCN/openidea-smart-tomcat/releases/download/v0.1.1/ruyimg.smart-tomcat-0.1.1.oiplugin"
-sha256 = "ddb13b5afbabc8195ccd1ae605466ef9383bb1622b9eb4a5a98549ddba15e2ac"
+version = "0.1.2"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat/releases/download/v0.1.2/ruyimg.smart-tomcat-0.1.2.oiplugin"
+sha256 = "89bd4eb143639acd92a785884586c809e65ea137c4a47568167ce95ff84ba39b"
