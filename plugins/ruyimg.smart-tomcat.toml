@@ -1,0 +1,15 @@
+repository = "https://github.com/RuyimgByCN/openidea-smart-tomcat"
+suggest = [
+  "src/main/webapp/WEB-INF/web.xml",
+  "WebContent/WEB-INF/web.xml",
+  "web/WEB-INF/web.xml",
+  "webapp/WEB-INF/web.xml",
+  "pom.xml",
+  "build.gradle",
+  "build.gradle.kts",
+]
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/RuyimgByCN/openidea-smart-tomcat/releases/download/v0.1.0/ruyimg.smart-tomcat-0.1.0.oiplugin"
+sha256 = "c2a132c4161c26ff3fb6f2ac83f2ef8917fad54b77737317d2083417758f5c4a"
