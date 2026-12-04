@@ -32,3 +32,8 @@ sha256 = "9cd57f4e7c470b7fcf1285c568aafb8ec0cca111659e0549b74fa640ef0006fd"
 version = "0.1.5"
 package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.1.5/ruyimg.spring-0.1.5.oiplugin"
 sha256 = "3aabde290ca762a333a59e2f8ac6c8e09312ad9bc332c31866825c7eca7fee31"
+
+[[versions]]
+version = "0.2.1"
+package = "https://github.com/RuyimgByCN/openidea-spring/releases/download/v0.2.1/ruyimg.spring-0.2.1.oiplugin"
+sha256 = "673815310aaddf3b3224f336eb42b7d2ac1c5ae27c082518153af2f7b854fc19"
