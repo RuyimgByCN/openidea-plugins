@@ -1,0 +1,15 @@
+repository = "https://github.com/RuyimgByCN/openidea-mybatis-pro"
+suggest = [
+  "pom.xml",
+  "build.gradle",
+  "build.gradle.kts",
+  "src/main/resources/mybatis-config.xml",
+  "src/main/resources/application.yml",
+  "src/main/resources/application.yaml",
+  "src/main/resources/application.properties",
+]
+
+[[versions]]
+version = "0.5.0"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.0/ruyimg.mybatis-pro-0.5.0.oiplugin"
+sha256 = "10f265094e76dd5e90711ddcbbe91ace0f3c5a675b9f34a248898df6ea544ce8"
