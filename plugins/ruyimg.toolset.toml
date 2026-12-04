@@ -9,3 +9,8 @@ sha256 = "d51e9210cf766ce90c8edcf837f74343e948c2dda759f6ba3fc0eb3971a3c705"
 version = "0.6.3"
 package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.6.3/ruyimg.toolset-0.6.3.oiplugin"
 sha256 = "62df9fdffd0ba9f6a710cedee0d44aa41fab91c3d9f7ce66077a7a69f23502fa"
+
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/RuyimgByCN/openidea-toolset/releases/download/v0.7.0/ruyimg.toolset-0.7.0.oiplugin"
+sha256 = "2222aeb10b16e028b8593f8d84eea685fd067c82299344021770a845af73b20a"
