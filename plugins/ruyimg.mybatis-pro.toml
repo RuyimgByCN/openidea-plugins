@@ -15,6 +15,6 @@ package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/
 sha256 = "0950f11b1c831e28ea3792411705266ac90cb8026014351dcda99fe6828be778"
 
 [[versions]]
-version = "0.5.6"
-package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.6/ruyimg.mybatis-pro-0.5.6.oiplugin"
-sha256 = "8e8e047e54382a5ca646f4a3db72b25ae3a1bfcc3ca0a21d5ff7322cc881d7d1"
+version = "0.5.7"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.7/ruyimg.mybatis-pro-0.5.7.oiplugin"
+sha256 = "24ce44bace069673668d8a334003ec06d989e2ae51ce86519d6d79a73b7f032d"
