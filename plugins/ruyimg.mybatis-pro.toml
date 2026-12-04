@@ -10,6 +10,6 @@ suggest = [
 ]
 
 [[versions]]
-version = "0.5.0"
-package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.0/ruyimg.mybatis-pro-0.5.0.oiplugin"
-sha256 = "10f265094e76dd5e90711ddcbbe91ace0f3c5a675b9f34a248898df6ea544ce8"
+version = "0.5.1"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.5.1/ruyimg.mybatis-pro-0.5.1.oiplugin"
+sha256 = "926f64ffc43a76b5e4b3b89e6257e350c53120a04923bf5dfaf65b424ac788f8"
