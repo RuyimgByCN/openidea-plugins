@@ -33,3 +33,8 @@ sha256 = "d2954e4f24018425553076425092e54f47c5cda1d4f251de6d61cbd6929f3dd7"
 version = "0.6.2"
 package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.2/ruyimg.mybatis-pro-0.6.2.oiplugin"
 sha256 = "392d44c1f858118ab89860e293f29f664da86b2f364b37d40055aab8b3cad5e0"
+
+[[versions]]
+version = "0.6.3"
+package = "https://github.com/RuyimgByCN/openidea-mybatis-pro/releases/download/v0.6.3/ruyimg.mybatis-pro-0.6.3.oiplugin"
+sha256 = "eb2e62c4cc2cdcab43caf2753e2dddf4e4a4b5ae4652ce6e2034a4863377adb9"
