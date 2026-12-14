@@ -1,0 +1,7 @@
+repository = "https://github.com/RuyimgByCN/openidea-maven-helper"
+suggest = ["pom.xml"]
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/RuyimgByCN/openidea-maven-helper/releases/download/v1.0.0/ruyimg.maven-helper-1.0.0.oiplugin"
+sha256 = "fafc971d559760d19b9c60908315ae6a982b0510cd09645b8e9c0bda28dc7663"
