@@ -13,4 +13,4 @@ sha256 = "4bfccf15cfea7616f5815de61dcb5d73fffb4b0e1ca9675aa7adfc7eef88be70"
 [[versions]]
 version = "0.2.2"
 package = "https://github.com/RuyimgByCN/openidea-codeglance-pro/releases/download/v0.2.2/ruyimg.codeglance-pro-0.2.2.oiplugin"
-sha256 = "d5918c8789157ad83f0dc4f8bc7549d1e63dd8d39925e6365f37e928a9189857"
+sha256 = "d355923e34533ad97fed2d9804236778d17f763d9f37253af3beb6c0d8d81667"
