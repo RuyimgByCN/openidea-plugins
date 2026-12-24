@@ -1,0 +1,7 @@
+repository = "https://github.com/RuyimgByCN/openidea-gitlab"
+suggest = [".gitlab-ci.yml"]
+
+[[versions]]
+version = "0.2.0"
+package = "https://github.com/RuyimgByCN/openidea-gitlab/releases/download/v0.2.0/ruyimg.gitlab-0.2.0.oiplugin"
+sha256 = "af3ef2387297da7a0c6591f96971c2e562002cc00da36644f463ab29465285c1"
