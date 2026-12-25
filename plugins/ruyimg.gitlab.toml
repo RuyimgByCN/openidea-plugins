@@ -9,4 +9,4 @@ sha256 = "18e6d17e460bb51a647bedb4475b08d21c3dd59a056ef31080ca7249e16948a1"
 [[versions]]
 version = "0.4.0"
 package = "https://github.com/RuyimgByCN/openidea-gitlab/releases/download/v0.4.0/ruyimg.gitlab-0.4.0.oiplugin"
-sha256 = "313b0e1080f4431a6228352b81028d7ebd770f5c08d7ca00c5d501dfc7ff45d7"
+sha256 = "e753cce8f3a01af248133d6cd566f3503be2fa6a0b62228ee3f7208c184c38dd"
