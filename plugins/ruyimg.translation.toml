@@ -66,6 +66,6 @@ package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/
 sha256 = "064cd8234ad30c47deb45bb1f7fdc587a7db1070b3302790ebfb3101dcc2d600"
 
 [[versions]]
-version = "0.5.2"
-package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.5.2/ruyimg.translation-0.5.2.oiplugin"
-sha256 = "abfafa5d6141483a72c9ad854d899926a754f05eeec5de20c1a6c1887518eed7"
+version = "0.5.3"
+package = "https://github.com/RuyimgByCN/openidea-translation/releases/download/v0.5.3/ruyimg.translation-0.5.3.oiplugin"
+sha256 = "fe9a4606654897fbaa382d8bb63ecd18a951dc4ce6e2ccd4e930937c7e6f55e7"
